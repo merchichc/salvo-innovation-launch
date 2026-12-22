@@ -7,9 +7,9 @@ export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
       { title: "Pricing — Salvo Innovation" },
-      { name: "description", content: "Clear prices, no surprises. Spark workshops, Salvo sprints, and Fleet ongoing engagements." },
+      { name: "description", content: "AI workshops at $5k, build projects at $15k, and monthly AI help from $1k. Clear prices, no surprises." },
       { property: "og:title", content: "Pricing — Salvo Innovation" },
-      { property: "og:description", content: "Spark workshops, Salvo sprints, and Fleet ongoing engagements." },
+      { property: "og:description", content: "AI workshops, build projects, and monthly AI help from $1k." },
       { property: "og:url", content: "https://salvoinnovation.com/pricing" },
     ],
     links: [{ rel: "canonical", href: "https://salvoinnovation.com/pricing" }],
@@ -33,15 +33,16 @@ export const Route = createFileRoute("/pricing")({
 
 
 const TIERS = [
-  { name: "Spark", price: "$5k", unit: "/ session", tag: "Single workshop", desc: "One sharp, facilitated session to break a specific logjam.", features: ["Half- or full-day workshop", "Agenda designed around your decision", "Facilitation + digital whiteboard", "Outcomes summary next day"], cta: "Book a Spark", highlight: false },
-  { name: "Salvo", price: "$15k", unit: "/ sprint", tag: "Most popular", desc: "The full product sprint — from fuzzy problem to a custom, tested prototype.", features: ["Full product sprint", "Pre-sprint scoping & recruiting", "A custom prototype + 5 user tests", "Decision, artefacts & next steps", "2-week follow-up check-in"], cta: "Book a Salvo", highlight: true },
-  { name: "Fleet", price: "Custom", unit: "", tag: "Ongoing", desc: "Embedded consulting and a cadence of workshops over months.", features: ["Fractional product leadership", "Recurring strategy & sprint cadence", "Team facilitation coaching", "Quarterly roadmap resets"], cta: "Talk to us", highlight: false },
+  { name: "Spark", price: "$5k", unit: "/ session", tag: "Workshop", desc: "Find out where AI would save your team the most time.", features: ["A half or full day, remote or in person", "A map of the work still done by hand", "A ranked list of what to automate", "A written plan for the first one, the next day"], cta: "Book a Spark", highlight: false },
+  { name: "Salvo", price: "$15k", unit: "/ project", tag: "Project", desc: "One job chosen, automated and in daily use.", features: ["The Spark workshop, included", "A working tool on your real data", "Connected to the systems you already use", "Training and a plain-English guide", "30 days of fixes after it goes live"], cta: "Book a Salvo", highlight: false },
+  { name: "Fleet", price: "$1k", unit: "/ month and up", tag: "Monthly", desc: "One repetitive job at a time, automated and looked after.", features: ["First tool built, no separate build fee", "Small changes as your work changes", "Fixes when something breaks", "A monthly check-in to choose what's next", "3 months to start, then month to month"], cta: "Start with Fleet", highlight: true },
 ];
 
 const FAQS = [
-  { id: "p1", q: "What's not included?", a: "Travel and venue for in-person sessions are billed at cost. Everything else — design, facilitation, tools, write-ups — is in the price." },
-  { id: "p2", q: "Can we mix consulting and workshops?", a: "That's exactly what Fleet is for. We'll shape a cadence that fits how your team actually works." },
-  { id: "p3", q: "Do you offer a guarantee?", a: "If you finish a Salvo sprint and don't have a clear decision and a tested prototype, we'll make it right. That's never happened, but the promise stands." },
+  { id: "p1", q: "What's not included?", a: "Subscriptions to the software and AI services your tool runs on. They're set up in your name and billed to you, and we estimate the monthly cost before you commit. Travel for in-person sessions is billed at cost." },
+  { id: "p2", q: "What makes a monthly plan cost more than $1k?", a: "The size of the job. $1k covers one straightforward job, such as reminders or a weekly report. Work that touches several systems costs more, and you'll have a fixed monthly price before we start." },
+  { id: "p3", q: "Can a project turn into a monthly plan?", a: "Yes. When a project's 30 days of fixes end, you can run the tool yourselves or move to Fleet and have us look after it." },
+  { id: "p4", q: "What happens if we stop?", a: "You keep the tool. It's yours, along with the guide to running it." },
 ];
 
 function PricingPage() {
@@ -52,7 +53,7 @@ function PricingPage() {
         <Container style={{ padding: "clamp(56px,8vw,96px) clamp(20px,5vw,56px)", textAlign: "center" }}>
           <div style={{ display: "flex", justifyContent: "center", marginBottom: 18 }}><Eyebrow>Pricing</Eyebrow></div>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.6rem,6vw,4.4rem)", lineHeight: 0.99, letterSpacing: "-0.035em", margin: 0 }}>Clear prices. No surprises.</h1>
-          <p style={{ marginTop: 20, fontSize: 20, color: "var(--text-secondary)", maxWidth: "46ch", margin: "20px auto 0" }}>Pick the burst that fits. Every option ends with a decision you can build on.</p>
+          <p style={{ marginTop: 20, fontSize: 20, color: "var(--text-secondary)", maxWidth: "46ch", margin: "20px auto 0" }}>A workshop to find the work, a project to build the tool, or a monthly plan to build it and keep it running.</p>
         </Container>
       </section>
 
@@ -62,7 +63,7 @@ function PricingPage() {
             {TIERS.map((t) => (
               <div key={t.name} className={`salvo-card${t.highlight ? " salvo-card--ink" : ""}`} style={{ padding: 32, display: "flex", flexDirection: "column", position: "relative", boxShadow: t.highlight ? "6px 6px 0 var(--signal-500)" : "var(--shadow-hard)" }}>
                 {t.highlight && (
-                  <span style={{ position: "absolute", top: -14, right: 22, background: "var(--signal-500)", color: "#fff", border: "2px solid var(--ink-900)", borderRadius: 999, padding: "5px 12px", fontFamily: "var(--font-mono)", fontSize: 10.5, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>Most popular</span>
+                  <span style={{ position: "absolute", top: -14, right: 22, background: "var(--signal-500)", color: "#fff", border: "2px solid var(--ink-900)", borderRadius: 999, padding: "5px 12px", fontFamily: "var(--font-mono)", fontSize: 10.5, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase" }}>Best for small teams</span>
                 )}
                 <div style={{ fontFamily: "var(--font-mono)", fontSize: 11, fontWeight: 700, letterSpacing: "0.16em", textTransform: "uppercase", color: t.highlight ? "var(--volt-500)" : "var(--signal-600)" }}>{t.tag}</div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 30, margin: "10px 0 4px", letterSpacing: "-0.02em", color: t.highlight ? "var(--paper)" : "var(--ink-900)" }}>{t.name}</h2>

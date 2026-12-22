@@ -6,7 +6,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About — Salvo Innovation" },
-      { name: "description", content: "A burst of fire, and a hand on the wheel. The story behind the name and the values that drive the work." },
+      { name: "description", content: "A burst of fire, and a hand on the wheel. The story behind the name, and how we decide what AI should and shouldn't do." },
       { property: "og:title", content: "About — Salvo Innovation" },
       { property: "og:description", content: "A burst of fire, and a hand on the wheel — the story behind Salvo." },
     ],
@@ -15,17 +15,17 @@ export const Route = createFileRoute("/about")({
 });
 
 const VALUES = [
-  { Icon: Target, t: "Decisions, not decks", d: "Every session ends with a real call the room owns — not a document that gathers dust." },
-  { Icon: Zap, t: "Momentum is the product", d: "A stuck team is expensive. We optimise for the fastest honest path forward." },
-  { Icon: Users, t: "The room is the expert", d: "Your team knows more than any consultant. We design the structure that gets it out." },
-  { Icon: Anchor, t: "Save what's worth saving", d: "We're honest about what to fix, what to ship, and what to let sink. Salvō — we save." },
+  { Icon: Target, t: "Working beats impressive", d: "A plain tool your team uses every day is worth more than a clever demo." },
+  { Icon: Zap, t: "One job at a time", d: "We finish one thing and get it into daily use before we start the next." },
+  { Icon: Users, t: "The room is the expert", d: "Your team knows the work better than any consultant. We build from what they tell us." },
+  { Icon: Anchor, t: "Save what's worth saving", d: "Some work shouldn't be automated. If a job needs a person, we'll say so." },
 ];
 
 function AboutPage() {
   return (
     <SiteLayout>
       <section style={{ background: "var(--paper)", position: "relative", overflow: "hidden", borderBottom: "2px solid var(--ink-900)" }}>
-        <img src="/brand/motif-burst-rays.svg" alt="" style={{ position: "absolute", left: -50, bottom: -70, width: 380, opacity: 0.8 }} />
+        <img src="/brand/motif-burst-rays.svg" alt="" style={{ position: "absolute", right: -50, bottom: -70, width: "min(380px, 48vw)", opacity: 0.8, transform: "scaleX(-1)" }} />
         <Container style={{ padding: "clamp(56px,8vw,104px) clamp(20px,5vw,56px)", position: "relative" }}>
           <div style={{ maxWidth: 820 }}>
             <Eyebrow>About Salvo</Eyebrow>
@@ -43,10 +43,10 @@ function AboutPage() {
                 A <span style={{ color: "var(--signal-500)" }}>salvo</span> is a broadside — a sudden, simultaneous burst of fire. In Latin, <span style={{ fontStyle: "italic" }}>salvō</span> means <span style={{ background: "linear-gradient(transparent 58%, var(--volt-500) 58%)" }}>“I save.”</span>
               </p>
               <p style={{ fontSize: 17, lineHeight: 1.65, color: "var(--text-secondary)", maxWidth: "54ch" }}>
-                That's the whole idea. We inject a burst of fire — of progress, of clarity, of momentum — into teams and ideas that have run aground. And we do it with a salvager's honesty: we save the ship worth saving, and we're straight with you about the rest.
+                That's the whole idea. We inject a burst of fire — of progress, of clarity, of momentum — into teams that have run aground. And we do it with a salvager's honesty: we save what's worth saving, and we're straight with you about the rest.
               </p>
               <p style={{ fontSize: 17, lineHeight: 1.65, color: "var(--text-secondary)", maxWidth: "54ch", marginTop: 14 }}>
-                Salvo Innovation was founded to make product work less precious and more decisive. We've spent the last decade running sprints, alignment days and embedded gigs for startups and big teams alike — and we'd love to do the same for yours.
+                Salvo started in workshops, helping product teams decide what to build. Now we build it too. AI has made it practical to give a small team the kind of custom tool only big companies used to afford, so that's where we've pointed the fire.
               </p>
             </div>
             <div style={{ display: "grid", gap: 16 }}>
@@ -83,7 +83,7 @@ function AboutPage() {
       <section style={{ padding: "clamp(48px,7vw,80px) 0" }}>
         <Container>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(160px,1fr))", gap: 28 }}>
-            {[["2020", "Studio founded"], ["500+", "Workshops run"], ["50+", "PRODUCTS LAUNCHED"], ["∞", "Sticky notes"]].map(([v, l]) => (
+            {[["2020", "Studio founded"], ["500+", "Workshops run"], ["∞", "Sticky notes"]].map(([v, l]) => (
               <div key={l}>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.4rem,5vw,3.4rem)", letterSpacing: "-0.03em", lineHeight: 1, color: "var(--signal-500)" }}>{v}</div>
                 <div style={{ marginTop: 8, fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--text-muted)" }}>{l}</div>
