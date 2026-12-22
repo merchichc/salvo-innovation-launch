@@ -9,6 +9,6 @@ Salvo Innovation helps businesses put AI to work on specific, repetitive jobs: r
 - [Home](/): What Salvo does and how we work.
 - [Services](/services): AI build projects, monthly AI help on retainer, and AI workshops.
 - [Workshops](/workshops): How we find the work worth automating, and the exercises we run.
-- [Pricing](/pricing): Spark workshops ($5k), Salvo projects ($15k), and Fleet monthly plans (from $750 a month).
+- [Pricing](/pricing): Spark workshops ($5k), Salvo projects ($15k), and Fleet monthly plans (from $1k a month).
 - [About](/about): The story behind the name and how we work.
 - [Contact](/contact): Tell us what you'd hand over.

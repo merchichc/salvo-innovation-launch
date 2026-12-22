@@ -46,7 +46,7 @@ function HeroHome() {
 function TwoWays() {
   const offers = [
     { Icon: Hammer, tag: "Project", price: "$15k fixed", title: "Build it with us", body: "You have a job in mind, or a list of them. We run a workshop to pick the right one, then build the tool and put it to work.", points: ["One workshop to choose the job", "A working tool, not a mockup", "Your team trained to use it"], cta: "How a project works", dark: false },
-    { Icon: Repeat, tag: "Monthly", price: "From $750 / month", title: "Keep us on it", body: "We take one repetitive job off your plate, look after it, then move on to the next. The build is included in the monthly fee.", points: ["First tool built, no separate build fee", "Fixes when something changes or breaks", "A monthly check-in to pick what's next"], cta: "How monthly works", dark: true },
+    { Icon: Repeat, tag: "Monthly", price: "From $1k / month", title: "Keep us on it", body: "We take one repetitive job off your plate, look after it, then move on to the next. The build is included in the monthly fee.", points: ["First tool built, no separate build fee", "Fixes when something changes or breaks", "A monthly check-in to pick what's next"], cta: "How monthly works", dark: true },
   ];
   return (
     <section style={{ padding: "clamp(64px,9vw,112px) 0", background: "var(--white)" }}>

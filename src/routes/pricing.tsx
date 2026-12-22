@@ -7,9 +7,9 @@ export const Route = createFileRoute("/pricing")({
   head: () => ({
     meta: [
       { title: "Pricing — Salvo Innovation" },
-      { name: "description", content: "AI workshops at $5k, build projects at $15k, and monthly AI help from $750. Clear prices, no surprises." },
+      { name: "description", content: "AI workshops at $5k, build projects at $15k, and monthly AI help from $1k. Clear prices, no surprises." },
       { property: "og:title", content: "Pricing — Salvo Innovation" },
-      { property: "og:description", content: "AI workshops, build projects, and monthly AI help from $750." },
+      { property: "og:description", content: "AI workshops, build projects, and monthly AI help from $1k." },
       { property: "og:url", content: "https://salvoinnovation.com/pricing" },
     ],
     links: [{ rel: "canonical", href: "https://salvoinnovation.com/pricing" }],
@@ -35,12 +35,12 @@ export const Route = createFileRoute("/pricing")({
 const TIERS = [
   { name: "Spark", price: "$5k", unit: "/ session", tag: "Workshop", desc: "Find out where AI would save your team the most time.", features: ["A half or full day, remote or in person", "A map of the work still done by hand", "A ranked list of what to automate", "A written plan for the first one, the next day"], cta: "Book a Spark", highlight: false },
   { name: "Salvo", price: "$15k", unit: "/ project", tag: "Project", desc: "One job chosen, automated and in daily use.", features: ["The Spark workshop, included", "A working tool on your real data", "Connected to the systems you already use", "Training and a plain-English guide", "30 days of fixes after it goes live"], cta: "Book a Salvo", highlight: false },
-  { name: "Fleet", price: "$750", unit: "/ month and up", tag: "Monthly", desc: "One repetitive job at a time, automated and looked after.", features: ["First tool built, no separate build fee", "Small changes as your work changes", "Fixes when something breaks", "A monthly check-in to choose what's next", "3 months to start, then month to month"], cta: "Start with Fleet", highlight: true },
+  { name: "Fleet", price: "$1k", unit: "/ month and up", tag: "Monthly", desc: "One repetitive job at a time, automated and looked after.", features: ["First tool built, no separate build fee", "Small changes as your work changes", "Fixes when something breaks", "A monthly check-in to choose what's next", "3 months to start, then month to month"], cta: "Start with Fleet", highlight: true },
 ];
 
 const FAQS = [
   { id: "p1", q: "What's not included?", a: "Subscriptions to the software and AI services your tool runs on. They're set up in your name and billed to you, and we estimate the monthly cost before you commit. Travel for in-person sessions is billed at cost." },
-  { id: "p2", q: "What makes a monthly plan cost more than $750?", a: "The size of the job. $750 covers one straightforward job, such as reminders or a weekly report. Work that touches several systems costs more, and you'll have a fixed monthly price before we start." },
+  { id: "p2", q: "What makes a monthly plan cost more than $1k?", a: "The size of the job. $1k covers one straightforward job, such as reminders or a weekly report. Work that touches several systems costs more, and you'll have a fixed monthly price before we start." },
   { id: "p3", q: "Can a project turn into a monthly plan?", a: "Yes. When a project's 30 days of fixes end, you can run the tool yourselves or move to Fleet and have us look after it." },
   { id: "p4", q: "What happens if we stop?", a: "You keep the tool. It's yours, along with the guide to running it." },
 ];
