@@ -43,7 +43,7 @@ export function ContactInquiry({
             <Row label="Interested in" value={interest} />
             <Hr style={{ borderColor: "#eee", margin: "16px 0" }} />
             <Text style={{ fontSize: 12, fontWeight: 700, letterSpacing: 1.2, textTransform: "uppercase", color: "#666", margin: "0 0 6px" }}>
-              What's stuck
+              What they'd hand over
             </Text>
             <Text style={{ fontSize: 15, lineHeight: 1.55, margin: 0, whiteSpace: "pre-wrap" }}>{message}</Text>
           </Section>
@@ -76,7 +76,7 @@ export const template = {
     name: "Jane Marlow",
     email: "jane@acme.com",
     team: "11–50",
-    interest: "A workshop",
-    message: "We can't agree on what to build next…",
+    interest: "Monthly plan",
+    message: "We spend every Friday chasing late invoices…",
   },
 } satisfies TemplateEntry;

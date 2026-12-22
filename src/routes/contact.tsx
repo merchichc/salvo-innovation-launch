@@ -8,9 +8,9 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Salvo Innovation" },
-      { name: "description", content: "Tell us what's stuck. A sentence or two is plenty to start — we'll reply within a working day." },
+      { name: "description", content: "Tell us what your team still does by hand. A sentence or two is plenty. We'll reply within a working day." },
       { property: "og:title", content: "Contact — Salvo Innovation" },
-      { property: "og:description", content: "Tell us what's stuck. We'll reply within a working day." },
+      { property: "og:description", content: "Tell us what your team still does by hand. We'll reply within a working day." },
     ],
   }),
   component: ContactPage,
@@ -54,9 +54,9 @@ function ContactPage() {
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 44 }}>
             <div>
               <Eyebrow>Book a salvo</Eyebrow>
-              <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.4rem,5vw,4rem)", lineHeight: 0.99, letterSpacing: "-0.035em", margin: "18px 0 0" }}>Tell us what's stuck.</h1>
+              <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.4rem,5vw,4rem)", lineHeight: 0.99, letterSpacing: "-0.035em", margin: "18px 0 0" }}>What are you still doing by hand?</h1>
               <p style={{ marginTop: 20, fontSize: 19, lineHeight: 1.55, color: "var(--text-secondary)", maxWidth: "44ch" }}>
-                A sentence or two is plenty to start. We'll reply with the fastest way through — and whether a workshop or a longer engagement fits.
+                A sentence or two is plenty to start. We'll tell you whether a tool could do it, and whether a project or a monthly plan fits.
               </p>
               <div style={{ marginTop: 36, display: "flex", flexDirection: "column", gap: 18 }}>
                 {details.map((d) => (
@@ -96,17 +96,17 @@ function ContactPage() {
                       </select>
                     </Field>
                     <Field label="Interested in">
-                      <select className="salvo-select" defaultValue="A workshop" name="interest">
-                        <option>A workshop</option><option>Product consulting</option><option>Ongoing (Fleet)</option><option>Not sure yet</option>
+                      <select className="salvo-select" defaultValue="Not sure yet" name="interest">
+                        <option>Not sure yet</option><option>Monthly plan</option><option>A project</option><option>A workshop</option>
                       </select>
                     </Field>
                   </div>
-                  <Field label="What's stuck?"><textarea className="salvo-textarea" name="message" rows={4} placeholder="We can't agree on what to build next…" required /></Field>
+                  <Field label="What would you hand over?"><textarea className="salvo-textarea" name="message" rows={4} placeholder="We spend every Friday chasing late invoices…" required /></Field>
                   <button type="submit" disabled={submitting} className="salvo-btn salvo-btn--primary salvo-btn--lg salvo-btn--full">
                     {submitting ? "Sending…" : <>Send it <ArrowRight size={18} /></>}
                   </button>
                   {error && <p style={{ color: "var(--signal-500)", fontSize: 13, textAlign: "center", margin: 0 }}>{error}</p>}
-                  <p style={{ fontFamily: "var(--font-mono)", fontSize: 11.5, color: "var(--text-muted)", textAlign: "center", margin: 0 }}>No spam. No 80-slide readouts. Just a fast, human reply.</p>
+                  <p style={{ fontFamily: "var(--font-mono)", fontSize: 11.5, color: "var(--text-muted)", textAlign: "center", margin: 0 }}>No spam. Just a fast, human reply.</p>
                 </form>
               )}
             </div>

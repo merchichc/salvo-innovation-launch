@@ -1,14 +1,14 @@
 # Salvo Innovation
 
-> Product consulting and workshop facilitation. We run sharp, decisive workshops and embedded consulting engagements that turn months of debate into a week of progress.
+> Salvo finds the work a team still does by hand, builds AI tools that do it, and keeps them running. Available as a fixed-price project or a monthly retainer.
 
-Salvo Innovation helps product teams get unstuck. We design and facilitate product sprints, strategy days and alignment workshops, and we offer fractional product leadership for teams that need steady guidance over months.
+Salvo Innovation helps businesses put AI to work on specific, repetitive jobs: reminders and follow-ups, moving data between systems, weekly reports, inbox sorting, scheduling, and answering common questions. Every build starts with a workshop with the people who do the work. Salvo has facilitated more than 500 workshops.
 
 ## Pages
 
 - [Home](/): What Salvo does and how we work.
-- [Services](/services): Digital product consulting and workshop design & facilitation.
-- [Workshops](/workshops): The exercises and techniques we run in the room.
-- [Pricing](/pricing): Spark workshops, Salvo sprints, and Fleet ongoing engagements.
-- [About](/about): Who we are and the studio behind Salvo.
-- [Contact](/contact): Book a workshop or start a conversation.
+- [Services](/services): AI build projects, monthly AI help on retainer, and AI workshops.
+- [Workshops](/workshops): How we find the work worth automating, and the exercises we run.
+- [Pricing](/pricing): Spark workshops ($5k), Salvo projects ($15k), and Fleet monthly plans (from $750 a month).
+- [About](/about): The story behind the name and how we work.
+- [Contact](/contact): Tell us what you'd hand over.

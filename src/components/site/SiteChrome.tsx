@@ -89,17 +89,18 @@ export function Nav() {
 }
 
 export function CTABand() {
+  const onPricing = useRouterState({ select: (s) => s.location.pathname === "/pricing" });
   return (
     <section style={{ background: "var(--signal-500)", borderTop: "2px solid var(--ink-900)", borderBottom: "2px solid var(--ink-900)" }}>
       <Container style={{ padding: "clamp(56px,8vw,96px) clamp(20px,5vw,56px)" }}>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 28, alignItems: "center", justifyContent: "space-between" }}>
           <div style={{ maxWidth: 640 }}>
-            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.2rem,4.5vw,3.4rem)", lineHeight: 1.02, letterSpacing: "-0.03em", color: "#fff", margin: 0 }}>Ready to get unstuck?</h2>
-            <p style={{ marginTop: 14, fontSize: 19, color: "rgba(255,255,255,0.92)", maxWidth: "48ch" }}>Tell us what's stuck. We'll tell you the fastest way through — usually in a week.</p>
+            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(2.2rem,4.5vw,3.4rem)", lineHeight: 1.02, letterSpacing: "-0.03em", color: "#fff", margin: 0 }}>What would you hand over first?</h2>
+            <p style={{ marginTop: 14, fontSize: 19, color: "rgba(255,255,255,0.92)", maxWidth: "48ch" }}>Tell us the job your team is tired of doing. We'll tell you whether a tool can do it, and what it would cost.</p>
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
             <Link to="/contact" className="salvo-btn salvo-btn--ink salvo-btn--lg">Book a salvo <ArrowRight size={18} /></Link>
-            <Link to="/workshops" className="salvo-btn salvo-btn--secondary salvo-btn--lg">See the formats</Link>
+            <Link to={onPricing ? "/services" : "/pricing"} className="salvo-btn salvo-btn--secondary salvo-btn--lg">{onPricing ? "See services" : "See pricing"}</Link>
           </div>
         </div>
       </Container>
@@ -115,7 +116,7 @@ export function Footer() {
         <div style={{ display: "flex", flexWrap: "wrap", gap: 40, justifyContent: "space-between" }}>
           <div style={{ maxWidth: 320 }}>
             <SalvoLogo tone="paper" size={32} />
-            <p style={{ marginTop: 18, color: "var(--text-on-dark-muted)", fontSize: 15.5, lineHeight: 1.6 }}>Product consulting and workshop facilitation. We bring the fire — you bring the product worth saving.</p>
+            <p style={{ marginTop: 18, color: "var(--text-on-dark-muted)", fontSize: 15.5, lineHeight: 1.6 }}>We find the work your team still does by hand, and build the AI tools that do it.</p>
           </div>
           <div style={{ display: "flex", gap: 56, flexWrap: "wrap" }}>
             <FootCol title="Company" items={[["Services", "/services"], ["Workshops", "/workshops"], ["Pricing", "/pricing"], ["About", "/about"]]} />
